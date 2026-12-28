@@ -1,0 +1,8 @@
+# Core offline pipeline & --demo mode (plus Python standard library)
+numpy>=1.24
+
+# Optional: online collection (fetch_macro_commodities.py / fetch_evidence.py / RSS collector)
+requests>=2.31
+
+# Optional: Edge/Chromium dual-width UI verification (verify_and_ui.py)
+# playwright>=1.45

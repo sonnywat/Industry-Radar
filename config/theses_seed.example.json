@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "note": "脱敏研究档案种子模板（不含任何商业版权原文摘要或个人持仓结论）。使用方式：复制为 theses_seed.json（或 data/theses_seed.json），按自己的行业分类与事件 ID 填写。",
+  "macro_context_ids": [],
+  "multi_ind_leaders": {
+    "EXAMPLE.000001": ["先进制造-工业机器人", "能源材料-特种金属"]
+  },
+  "commodity_anchors": {
+    "spec_metals": ["SCU0", "SLI0"],
+    "spec_materials": ["SCR0", "SUR0"],
+    "theme_smart_mfg": ["SCU0"]
+  },
+  "macro_anchors": {
+    "robotics": ["pmi", "industrial"],
+    "spec_metals": ["ppi_cpi", "pmi"],
+    "med_devices": ["retail", "cpi"],
+    "ai_comm": ["customs", "money"]
+  },
+  "etf_bm_map": {
+    "robotics": "900002",
+    "spec_metals": "900003",
+    "med_devices": "900004",
+    "ai_comm": "900001"
+  },
+  "recall_rules": {
+    "robotics": {
+      "include": ["工业机器人", "减速器", "伺服系统", "智能制造", "自动化产线"],
+      "exclude": ["扫地机器人"]
+    },
+    "spec_metals": {
+      "include": ["特种金属", "高温合金", "精炼铜", "矿端供给", "加工费"],
+      "exclude": ["奖牌"]
+    },
+    "med_devices": {
+      "include": ["医疗器械", "体外诊断", "影像设备", "高值耗材", "集采"],
+      "exclude": []
+    },
+    "ai_comm": {
+      "include": ["算力通信", "高速光模块", "数据中心", "网络交换机", "智算中心"],
+      "exclude": []
+    },
+    "theme_smart_mfg": {
+      "include": ["工业机器人", "精密加工", "智能装备"],
+      "exclude": []
+    },
+    "theme_ai_infra": {
+      "include": ["算力中心", "光互联", "服务器集群"],
+      "exclude": []
+    }
+  },
+  "extra_chains": {
+    "robotics": [
+      {
+        "upstream": "减速器 / 伺服电机 / 控制器",
+        "downstream": "工业机器人整机与自动化集成",
+        "status": "示例模板",
+        "hypothesis": "制造业自动化升级先带动上游核心零部件出货与毛利修复。",
+        "verify": "跟踪下游资本开支、核心零部件单季营收及合同负债增速。",
+        "invalidate": "下游扩产推迟或行业价格竞争加剧。"
+      }
+    ],
+    "spec_metals": [
+      {
+        "upstream": "矿山开采与冶炼配额",
+        "downstream": "高端合金与精密结构件",
+        "status": "示例模板",
+        "hypothesis": "供给刚性叠加高附加值下游需求放量，支撑板块盈利中枢。",
+        "verify": "跟踪库存变化、期货 60 日动量及行业毛利率。",
+        "invalidate": "显性库存持续累积或下游需求回落。"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "card_id": "robotics",
+      "tier": "core",
+      "industry": "先进制造-工业机器人",
+      "title": "工业机器人（模板示例）：关注基本面拐点与订单验证",
+      "action": "值得深入",
+      "watched_demo": true,
+      "why_now": "模板占位说明：替换为您的当前研究假设、拥挤度评估与估值位置观察。",
+      "evidence": [],
+      "verify": "跟踪单季营收/盈利、合同负债同比变化及核心公司实质性公告。",
+      "invalidate": "连续两期基本面扩散分显著回落或库存/应收异常预警扩散。",
+      "gap": "请按需接入行业订单月度数据或高频招投标指标。"
+    },
+    {
+      "card_id": "spec_metals",
+      "tier": "core",
+      "industry": "能源材料-特种金属",
+      "title": "特种金属（模板示例）：景气共振与资源供给锚定",
+      "action": "继续观察",
+      "watched_demo": true,
+      "why_now": "模板占位说明：可联动期货连续合约与 PPI-CPI 剪刀差校验景气周期。",
+      "evidence": [],
+      "verify": "对照对应商品期货 60 日趋势与成分股毛利率变动。",
+      "invalidate": "商品价格破位下行或下游订单同比转负。",
+      "gap": "缺少周度显性库存与现货升贴水曲线。"
+    },
+    {
+      "card_id": "med_devices",
+      "tier": "expanded",
+      "industry": "医疗健康-医疗器械",
+      "title": "医疗器械（模板示例）：低估值筑底跟踪",
+      "action": "筑底核查",
+      "watched_demo": false,
+      "why_now": "模板占位说明：观察估值处于历史低位时基本面是否出现企稳迹象。",
+      "evidence": [],
+      "verify": "核查集采落地节奏、单季盈利环比修复及海外收入占比。",
+      "invalidate": "政策控费超预期或毛利率持续下滑。",
+      "gap": "暂未接入医院招采月度高频统计。"
+    },
+    {
+      "card_id": "ai_comm",
+      "tier": "core",
+      "industry": "信息基建-算力通信",
+      "title": "算力通信（模板示例）：区分预期先行与盈利兑现",
+      "action": "预期先行",
+      "watched_demo": true,
+      "why_now": "模板占位说明：股价超额显著领先时需严防估值拥挤与基本面兑现落差。",
+      "evidence": [],
+      "verify": "跟踪资本开支指引、合同负债及实盘 ETF 基准相对表现。",
+      "invalidate": "下游资本开支下修或毛利率低于预期。",
+      "gap": "缺少高频产品出货量与价格监测。"
+    }
+  ]
+}

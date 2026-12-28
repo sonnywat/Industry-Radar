@@ -1,0 +1,28 @@
+# Runtime databases & generated local data (never commit raw/personal data)
+data/*
+
+# Keep static rule / example templates if placed under data/
+!data/sources_config.json
+!data/*.example.json
+
+# Isolated synthetic demo outputs (docs/index.html is intentionally kept for GitHub Pages Live Demo)
+demo/data_demo/
+demo/dist_demo/
+
+# Build outputs
+dist/
+
+# Secrets & local overrides
+.env
+.env.*
+!.env.example
+theses_seed.json
+
+# Python / OS / Editor artifacts
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

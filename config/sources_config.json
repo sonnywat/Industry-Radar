@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "note": "通用公开 RSS / Atom 采集配置模板。启用前请确认目标站点允许合规订阅访问；任意单源 403/超时仅记录降级状态，不会中断主流程。",
+  "request_timeout_sec": 12,
+  "user_agent": "industry-radar/1.0 (+https://github.com/sonnywat/industry-radar)",
+  "sources": [
+    {
+      "name": "示例宏观政策RSS模板",
+      "type": "rss",
+      "url": "https://example.org/rss/macro-policy.xml",
+      "enabled": false,
+      "issuer": "宏观政策示例",
+      "tags": ["macro", "policy"],
+      "notes": "请替换为您所在地区可合规访问的公开央行/统计局/部委 RSS 源后将 enabled 设为 true。"
+    },
+    {
+      "name": "示例能源与大宗Atom模板",
+      "type": "atom",
+      "url": "https://example.org/atom/commodities.xml",
+      "enabled": false,
+      "issuer": "大宗商品示例",
+      "tags": ["commodity", "energy"],
+      "notes": "支持标准 Atom `<entry>` 与 RSS `<item>` 自动解析，同时记录 published 与 first_seen。"
+    },
+    {
+      "name": "示例科技产业资讯RSS模板",
+      "type": "rss",
+      "url": "https://example.org/rss/industry-tech.xml",
+      "enabled": false,
+      "issuer": "产业资讯示例",
+      "tags": ["tech", "industry"],
+      "notes": "若目标返回 HTTP 403 / 429，采集器会自动在 news_sources_health 中记为 degraded_403 / degraded_429。"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+"""Industry Radar core package."""
